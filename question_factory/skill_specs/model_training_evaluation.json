@@ -1,0 +1,285 @@
+{
+  "domain_id": "model_training_evaluation",
+  "domain_name": "模型訓練與評估",
+  "skills": [
+    {
+      "skill_id": "linear_regression",
+      "name": "線性回歸",
+      "description": "能理解線性模型、係數與誤差。",
+      "learning_objectives": [
+        "能理解線性回歸的核心概念",
+        "能在實務資料流程中使用線性回歸",
+        "能辨識線性回歸常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背線性回歸定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用線性回歸",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "logistic_regression",
+      "name": "邏輯斯回歸",
+      "description": "能理解分類機率、decision threshold 與係數。",
+      "learning_objectives": [
+        "能理解邏輯斯回歸的核心概念",
+        "能在實務資料流程中使用邏輯斯回歸",
+        "能辨識邏輯斯回歸常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背邏輯斯回歸定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用邏輯斯回歸",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "decision_tree",
+      "name": "決策樹",
+      "description": "能理解切分規則、overfitting 與解釋性。",
+      "learning_objectives": [
+        "能理解決策樹的核心概念",
+        "能在實務資料流程中使用決策樹",
+        "能辨識決策樹常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背決策樹定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用決策樹",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "random_forest",
+      "name": "Random Forest",
+      "description": "能理解 bagging、特徵重要度與泛化。",
+      "learning_objectives": [
+        "能理解Random Forest的核心概念",
+        "能在實務資料流程中使用Random Forest",
+        "能辨識Random Forest常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背Random Forest定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用Random Forest",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "xgboost",
+      "name": "Gradient Boosting / XGBoost",
+      "description": "能理解 boosting、learning rate 與早停。",
+      "learning_objectives": [
+        "能理解Gradient Boosting / XGBoost的核心概念",
+        "能在實務資料流程中使用Gradient Boosting / XGBoost",
+        "能辨識Gradient Boosting / XGBoost常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背Gradient Boosting / XGBoost定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用Gradient Boosting / XGBoost",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "cross_validation",
+      "name": "交叉驗證",
+      "description": "能使用 K-fold、stratified split 與 time-series split。",
+      "learning_objectives": [
+        "能理解交叉驗證的核心概念",
+        "能在實務資料流程中使用交叉驗證",
+        "能辨識交叉驗證常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背交叉驗證定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用交叉驗證",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "metrics_classification",
+      "name": "分類指標",
+      "description": "能判斷 accuracy、precision、recall、F1、AUC。",
+      "learning_objectives": [
+        "能理解分類指標的核心概念",
+        "能在實務資料流程中使用分類指標",
+        "能辨識分類指標常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背分類指標定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用分類指標",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "metrics_regression",
+      "name": "回歸指標",
+      "description": "能判斷 MAE、RMSE、R2 的適用場景。",
+      "learning_objectives": [
+        "能理解回歸指標的核心概念",
+        "能在實務資料流程中使用回歸指標",
+        "能辨識回歸指標常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背回歸指標定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用回歸指標",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "overfitting_underfitting",
+      "name": "過擬合與欠擬合",
+      "description": "能從 train/valid 表現判斷模型問題。",
+      "learning_objectives": [
+        "能理解過擬合與欠擬合的核心概念",
+        "能在實務資料流程中使用過擬合與欠擬合",
+        "能辨識過擬合與欠擬合常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背過擬合與欠擬合定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用過擬合與欠擬合",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    }
+  ]
+}

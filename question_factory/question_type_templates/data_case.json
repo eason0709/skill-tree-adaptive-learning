@@ -1,0 +1,8 @@
+{
+  "question_type": "data_case",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "context", "question", "choices", "answer", "explanation", "tags"],
+  "goal": "給資料情境，測試使用者能否判斷資料處理風險與處理方法。",
+  "must_include": ["具體資料情境", "可能發生的問題", "可操作的解釋"],
+  "must_avoid": ["沒有明確情境", "選項都可接受", "解釋只重複答案"],
+  "default_difficulty": 4
+}

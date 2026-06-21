@@ -1,0 +1,422 @@
+[
+  {
+    "source_id": "python_basics_source_1",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_basics"
+    ],
+    "topic": "Python 基本語法 常見情境 1",
+    "summary": "Python 基本語法 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_basics_source_2",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_basics"
+    ],
+    "topic": "Python 基本語法 常見情境 2",
+    "summary": "Python 基本語法 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_basics_source_3",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_basics"
+    ],
+    "topic": "Python 基本語法 常見情境 3",
+    "summary": "Python 基本語法 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_list_dict_source_1",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_list_dict"
+    ],
+    "topic": "list / dict / set 常見情境 1",
+    "summary": "list / dict / set 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_list_dict_source_2",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_list_dict"
+    ],
+    "topic": "list / dict / set 常見情境 2",
+    "summary": "list / dict / set 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_list_dict_source_3",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_list_dict"
+    ],
+    "topic": "list / dict / set 常見情境 3",
+    "summary": "list / dict / set 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_function_source_1",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_function"
+    ],
+    "topic": "函式與參數 常見情境 1",
+    "summary": "函式與參數 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_function_source_2",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_function"
+    ],
+    "topic": "函式與參數 常見情境 2",
+    "summary": "函式與參數 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_function_source_3",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_function"
+    ],
+    "topic": "函式與參數 常見情境 3",
+    "summary": "函式與參數 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_loop_condition_source_1",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_loop_condition"
+    ],
+    "topic": "迴圈與條件判斷 常見情境 1",
+    "summary": "迴圈與條件判斷 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_loop_condition_source_2",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_loop_condition"
+    ],
+    "topic": "迴圈與條件判斷 常見情境 2",
+    "summary": "迴圈與條件判斷 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_loop_condition_source_3",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_loop_condition"
+    ],
+    "topic": "迴圈與條件判斷 常見情境 3",
+    "summary": "迴圈與條件判斷 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_error_handling_source_1",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_error_handling"
+    ],
+    "topic": "Python 錯誤處理 常見情境 1",
+    "summary": "Python 錯誤處理 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_error_handling_source_2",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_error_handling"
+    ],
+    "topic": "Python 錯誤處理 常見情境 2",
+    "summary": "Python 錯誤處理 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "python_error_handling_source_3",
+    "domain_id": "python_basics",
+    "skills": [
+      "python_error_handling"
+    ],
+    "topic": "Python 錯誤處理 常見情境 3",
+    "summary": "Python 錯誤處理 在 Python 基礎與資料結構 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  }
+]

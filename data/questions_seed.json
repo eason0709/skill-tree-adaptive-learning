@@ -1,0 +1,1464 @@
+[
+  {
+    "question_id": "q_la_001",
+    "skill_id": "python_basics",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "在資料表格中，一個 feature 通常代表什麼？",
+    "choices": [
+      "模型的最終準確率",
+      "一筆資料的多個可量測屬性",
+      "訓練完成後的權重檔案",
+      "資料庫的登入密碼"
+    ],
+    "answer": "一筆資料的多個可量測屬性",
+    "explanation": "feature 是用來描述樣本的可量測屬性，例如年齡、收入、感測器數值或類別欄位。",
+    "tags": [
+      "legacy",
+      "test",
+      "python_basics"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構"
+  },
+  {
+    "question_id": "v09_python_basics_concept_check_1_06e30341",
+    "skill_id": "python_basics",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n請判斷學習「Python 基本語法」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "先確認核心概念與使用條件，而不是只背函式名稱"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_basics_code_function_2_cd1a4ff3",
+    "skill_id": "python_basics",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n\n以下程式碼出現在資料流程中：\nx = '3'\ny = 2\nprint(x * y)\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這段程式是在完成指定資料處理或模型流程的一個步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_basics_code_bug_3_7c6bd691",
+    "skill_id": "python_basics",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n\n以下程式碼可能可以執行，但你要做 code review：\nx = '3'\ny = 2\nprint(x * y)\n\n若這段與「Python 基本語法」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_basics_data_case_4_32e3b746",
+    "skill_id": "python_basics",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「Python 基本語法」時，下列哪個決策較合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_basics_evaluation_trap_5_f6e6ec7e",
+    "skill_id": "python_basics",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「Python 基本語法」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_basics_pipeline_choice_6_6e2a6036",
+    "skill_id": "python_basics",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n你要把「Python 基本語法」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_basics_error_message_7_5bc791ad",
+    "skill_id": "python_basics",
+    "question_type": "error_message",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n\n錯誤訊息：ValueError: input data for python_basics has unexpected format\n\n這類錯誤最可能表示哪個問題？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致"
+    ],
+    "answer": "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "error_message",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_basics_compare_methods_8_d53133e8",
+    "skill_id": "python_basics",
+    "question_type": "compare_methods",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\n你正在比較兩種處理「Python 基本語法」的方法。下列哪個比較基準較合理？",
+    "choices": [
+      "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "compare_methods",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_basics_failure_analysis_9_6622a865",
+    "skill_id": "python_basics",
+    "question_type": "failure_analysis",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 基本語法。\nNotebook 結果正常，但正式流程表現異常。若要排查「Python 基本語法」相關問題，第一步應該看什麼？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型"
+    ],
+    "answer": "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+    "explanation": "本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_basics",
+      "failure_analysis",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_list_dict_concept_check_1_fea2076b",
+    "skill_id": "python_list_dict",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n請判斷學習「list / dict / set」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "先確認核心概念與使用條件，而不是只背函式名稱",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_list_dict_code_function_2_114f575a",
+    "skill_id": "python_list_dict",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n\n以下程式碼出現在資料流程中：\ncounts = {}\nfor city in cities:\n    counts[city] = counts.get(city, 0) + 1\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這段程式是在完成指定資料處理或模型流程的一個步驟",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_list_dict_code_bug_3_c126fd40",
+    "skill_id": "python_list_dict",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n\n以下程式碼可能可以執行，但你要做 code review：\ncounts = {}\nfor city in cities:\n    counts[city] = counts.get(city, 0) + 1\n\n若這段與「list / dict / set」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_list_dict_data_case_4_86e9cf49",
+    "skill_id": "python_list_dict",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「list / dict / set」時，下列哪個決策較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_list_dict_evaluation_trap_5_7a6ade01",
+    "skill_id": "python_list_dict",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「list / dict / set」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_list_dict_pipeline_choice_6_284459f7",
+    "skill_id": "python_list_dict",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n你要把「list / dict / set」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_list_dict_error_message_7_53e2fb54",
+    "skill_id": "python_list_dict",
+    "question_type": "error_message",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n\n錯誤訊息：ValueError: input data for python_list_dict has unexpected format\n\n這類錯誤最可能表示哪個問題？",
+    "choices": [
+      "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "error_message",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_list_dict_compare_methods_8_09f65676",
+    "skill_id": "python_list_dict",
+    "question_type": "compare_methods",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\n你正在比較兩種處理「list / dict / set」的方法。下列哪個比較基準較合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "compare_methods",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_list_dict_failure_analysis_9_773202fe",
+    "skill_id": "python_list_dict",
+    "question_type": "failure_analysis",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：list / dict / set。\nNotebook 結果正常，但正式流程表現異常。若要排查「list / dict / set」相關問題，第一步應該看什麼？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+    "explanation": "本題測的是「list / dict / set」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_list_dict",
+      "failure_analysis",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_function_concept_check_1_1e86d786",
+    "skill_id": "python_function",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n請判斷學習「函式與參數」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "先確認核心概念與使用條件，而不是只背函式名稱",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_function_code_function_2_16d22b08",
+    "skill_id": "python_function",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n\n以下程式碼出現在資料流程中：\ndef normalize(x, mean, std):\n    return (x - mean) / std\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "這段程式是在完成指定資料處理或模型流程的一個步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_function_code_bug_3_b1255032",
+    "skill_id": "python_function",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n\n以下程式碼可能可以執行，但你要做 code review：\ndef normalize(x, mean, std):\n    return (x - mean) / std\n\n若這段與「函式與參數」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_function_data_case_4_62e68be1",
+    "skill_id": "python_function",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「函式與參數」時，下列哪個決策較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_function_evaluation_trap_5_f281f955",
+    "skill_id": "python_function",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「函式與參數」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_function_pipeline_choice_6_5f780948",
+    "skill_id": "python_function",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n你要把「函式與參數」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_function_error_message_7_2bb8598e",
+    "skill_id": "python_function",
+    "question_type": "error_message",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n\n錯誤訊息：ValueError: input data for python_function has unexpected format\n\n這類錯誤最可能表示哪個問題？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "error_message",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_function_compare_methods_8_56fba430",
+    "skill_id": "python_function",
+    "question_type": "compare_methods",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\n你正在比較兩種處理「函式與參數」的方法。下列哪個比較基準較合理？",
+    "choices": [
+      "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "compare_methods",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_function_failure_analysis_9_29fd31aa",
+    "skill_id": "python_function",
+    "question_type": "failure_analysis",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：函式與參數。\nNotebook 結果正常，但正式流程表現異常。若要排查「函式與參數」相關問題，第一步應該看什麼？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+    "explanation": "本題測的是「函式與參數」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_function",
+      "failure_analysis",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_loop_condition_concept_check_1_b1a05c10",
+    "skill_id": "python_loop_condition",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n請判斷學習「迴圈與條件判斷」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "先確認核心概念與使用條件，而不是只背函式名稱",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_loop_condition_code_function_2_47b3e76c",
+    "skill_id": "python_loop_condition",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n\n以下程式碼出現在資料流程中：\nvalid_rows = []\nfor row in rows:\n    if row['age'] is not None:\n        valid_rows.append(row)\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "這段程式是在完成指定資料處理或模型流程的一個步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_loop_condition_code_bug_3_28925480",
+    "skill_id": "python_loop_condition",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n\n以下程式碼可能可以執行，但你要做 code review：\nvalid_rows = []\nfor row in rows:\n    if row['age'] is not None:\n        valid_rows.append(row)\n\n若這段與「迴圈與條件判斷」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_loop_condition_data_case_4_5b1a46c5",
+    "skill_id": "python_loop_condition",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「迴圈與條件判斷」時，下列哪個決策較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_loop_condition_evaluation_trap_5_5cbf6153",
+    "skill_id": "python_loop_condition",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「迴圈與條件判斷」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_loop_condition_pipeline_choice_6_f46188c6",
+    "skill_id": "python_loop_condition",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n你要把「迴圈與條件判斷」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_loop_condition_error_message_7_c6ce4540",
+    "skill_id": "python_loop_condition",
+    "question_type": "error_message",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n\n錯誤訊息：ValueError: input data for python_loop_condition has unexpected format\n\n這類錯誤最可能表示哪個問題？",
+    "choices": [
+      "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "error_message",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_loop_condition_compare_methods_8_1d60f7f1",
+    "skill_id": "python_loop_condition",
+    "question_type": "compare_methods",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\n你正在比較兩種處理「迴圈與條件判斷」的方法。下列哪個比較基準較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應根據資料型態、問題目標、可解釋性與評估指標選方法"
+    ],
+    "answer": "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "compare_methods",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_loop_condition_failure_analysis_9_00c62412",
+    "skill_id": "python_loop_condition",
+    "question_type": "failure_analysis",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：迴圈與條件判斷。\nNotebook 結果正常，但正式流程表現異常。若要排查「迴圈與條件判斷」相關問題，第一步應該看什麼？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+    "explanation": "本題測的是「迴圈與條件判斷」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_loop_condition",
+      "failure_analysis",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_error_handling_concept_check_1_2beeb5e0",
+    "skill_id": "python_error_handling",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n請判斷學習「Python 錯誤處理」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "先確認核心概念與使用條件，而不是只背函式名稱",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_error_handling_code_function_2_baaec875",
+    "skill_id": "python_error_handling",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n\n以下程式碼出現在資料流程中：\nvalue = record['age']\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這段程式是在完成指定資料處理或模型流程的一個步驟"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_error_handling_code_bug_3_54f559a9",
+    "skill_id": "python_error_handling",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n\n以下程式碼可能可以執行，但你要做 code review：\nvalue = record['age']\n\n若這段與「Python 錯誤處理」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_error_handling_data_case_4_63b45591",
+    "skill_id": "python_error_handling",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「Python 錯誤處理」時，下列哪個決策較合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_error_handling_evaluation_trap_5_2f589467",
+    "skill_id": "python_error_handling",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「Python 錯誤處理」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_error_handling_pipeline_choice_6_4187e981",
+    "skill_id": "python_error_handling",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n你要把「Python 錯誤處理」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_error_handling_error_message_7_3427aa90",
+    "skill_id": "python_error_handling",
+    "question_type": "error_message",
+    "difficulty": 4,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n\n錯誤訊息：ValueError: input data for python_error_handling has unexpected format\n\n這類錯誤最可能表示哪個問題？",
+    "choices": [
+      "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "error_message",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_python_error_handling_compare_methods_8_5bb44bb2",
+    "skill_id": "python_error_handling",
+    "question_type": "compare_methods",
+    "difficulty": 3,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\n你正在比較兩種處理「Python 錯誤處理」的方法。下列哪個比較基準較合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "compare_methods",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_python_error_handling_failure_analysis_9_19d03bbd",
+    "skill_id": "python_error_handling",
+    "question_type": "failure_analysis",
+    "difficulty": 5,
+    "question": "子領域：Python 基礎與資料結構。技能：Python 錯誤處理。\nNotebook 結果正常，但正式流程表現異常。若要排查「Python 錯誤處理」相關問題，第一步應該看什麼？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型"
+    ],
+    "answer": "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+    "explanation": "本題測的是「Python 錯誤處理」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "python_basics",
+      "python_error_handling",
+      "failure_analysis",
+      "v0.9"
+    ],
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_selection_concept_check_1_06f00d38",
+    "skill_id": "pandas_selection",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n請判斷學習「資料選取與篩選」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "先確認核心概念與使用條件，而不是只背函式名稱",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_pandas_selection_code_function_2_70e57113",
+    "skill_id": "pandas_selection",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n\n以下程式碼出現在資料流程中：\nadult = df.loc[df['age'] >= 18, ['age', 'income']]\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這段程式是在完成指定資料處理或模型流程的一個步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_pandas_selection_code_bug_3_e88b2c88",
+    "skill_id": "pandas_selection",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n\n以下程式碼可能可以執行，但你要做 code review：\nadult = df.loc[df['age'] >= 18, ['age', 'income']]\n\n若這段與「資料選取與篩選」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_selection_data_case_4_a7408ba0",
+    "skill_id": "pandas_selection",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「資料選取與篩選」時，下列哪個決策較合理？",
+    "choices": [
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_selection_evaluation_trap_5_3ccd94b4",
+    "skill_id": "pandas_selection",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「資料選取與篩選」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_selection_pipeline_choice_6_c8dc256c",
+    "skill_id": "pandas_selection",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n你要把「資料選取與篩選」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_selection_error_message_7_b1a31b6a",
+    "skill_id": "pandas_selection",
+    "question_type": "error_message",
+    "difficulty": 4,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n\n錯誤訊息：ValueError: input data for pandas_selection has unexpected format\n\n這類錯誤最可能表示哪個問題？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "這通常代表輸入資料、欄位、型態或前處理流程與預期不一致",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "error_message",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_selection_compare_methods_8_4defc288",
+    "skill_id": "pandas_selection",
+    "question_type": "compare_methods",
+    "difficulty": 3,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\n你正在比較兩種處理「資料選取與篩選」的方法。下列哪個比較基準較合理？",
+    "choices": [
+      "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估"
+    ],
+    "answer": "應根據資料型態、問題目標、可解釋性與評估指標選方法",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "compare_methods",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_pandas_selection_failure_analysis_9_9de1b74d",
+    "skill_id": "pandas_selection",
+    "question_type": "failure_analysis",
+    "difficulty": 5,
+    "question": "子領域：Pandas 資料處理。技能：資料選取與篩選。\nNotebook 結果正常，但正式流程表現異常。若要排查「資料選取與篩選」相關問題，第一步應該看什麼？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型"
+    ],
+    "answer": "應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型",
+    "explanation": "本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "failure_analysis",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_missing_values_concept_check_1_fdee0619",
+    "skill_id": "pandas_missing_values",
+    "question_type": "concept_check",
+    "difficulty": 1,
+    "question": "子領域：Pandas 資料處理。技能：缺失值處理。\n請判斷學習「缺失值處理」時，哪個觀念最能避免只背定義而無法應用？",
+    "choices": [
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "先確認核心概念與使用條件，而不是只背函式名稱"
+    ],
+    "answer": "先確認核心概念與使用條件，而不是只背函式名稱",
+    "explanation": "本題測的是「缺失值處理」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "concept_check",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_pandas_missing_values_code_function_2_9457183b",
+    "skill_id": "pandas_missing_values",
+    "question_type": "code_function",
+    "difficulty": 3,
+    "question": "子領域：Pandas 資料處理。技能：缺失值處理。\n\n以下程式碼出現在資料流程中：\nmedian_age = X_train['age'].median()\nX_valid['age'] = X_valid['age'].fillna(median_age)\n\n這段程式主要完成哪一類操作？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這段程式是在完成指定資料處理或模型流程的一個步驟",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "這段程式是在完成指定資料處理或模型流程的一個步驟",
+    "explanation": "本題測的是「缺失值處理」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "code_function",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 60
+  },
+  {
+    "question_id": "v09_pandas_missing_values_code_bug_3_eaf31c53",
+    "skill_id": "pandas_missing_values",
+    "question_type": "code_bug",
+    "difficulty": 4,
+    "question": "子領域：Pandas 資料處理。技能：缺失值處理。\n\n以下程式碼可能可以執行，但你要做 code review：\nmedian_age = X_train['age'].median()\nX_valid['age'] = X_valid['age'].fillna(median_age)\n\n若這段與「缺失值處理」相關，最需要優先檢查哪種風險？",
+    "choices": [
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+      "只要程式可以執行，就代表流程一定正確",
+      "最好的處理方式一定是改用更複雜的深度學習模型"
+    ],
+    "answer": "最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤",
+    "explanation": "本題測的是「缺失值處理」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "code_bug",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_missing_values_data_case_4_44f8102e",
+    "skill_id": "pandas_missing_values",
+    "question_type": "data_case",
+    "difficulty": 4,
+    "question": "子領域：Pandas 資料處理。技能：缺失值處理。\n你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「缺失值處理」時，下列哪個決策較合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "應先分析資料分布、缺失、型態與切分方式，再決定處理策略",
+    "explanation": "本題測的是「缺失值處理」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "data_case",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_missing_values_evaluation_trap_5_a5ebe542",
+    "skill_id": "pandas_missing_values",
+    "question_type": "evaluation_trap",
+    "difficulty": 5,
+    "question": "子領域：Pandas 資料處理。技能：缺失值處理。\n模型在 validation 指標很好，但換到另一批資料後下降。若問題與「缺失值處理」相關，下列哪個評估判斷較合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境",
+    "explanation": "本題測的是「缺失值處理」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "evaluation_trap",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  },
+  {
+    "question_id": "v09_pandas_missing_values_pipeline_choice_6_5bd402ea",
+    "skill_id": "pandas_missing_values",
+    "question_type": "pipeline_choice",
+    "difficulty": 5,
+    "question": "子領域：Pandas 資料處理。技能：缺失值處理。\n你要把「缺失值處理」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",
+    "choices": [
+      "最好的處理方式一定是改用更複雜的深度學習模型",
+      "這個問題通常可以忽略，因為不會影響訓練或評估",
+      "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+      "只要程式可以執行，就代表流程一定正確"
+    ],
+    "answer": "較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟",
+    "explanation": "本題測的是「缺失值處理」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "pipeline_choice",
+      "v0.9"
+    ],
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理",
+    "estimated_time_sec": 90
+  }
+]

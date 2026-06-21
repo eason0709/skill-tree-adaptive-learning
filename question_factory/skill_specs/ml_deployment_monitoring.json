@@ -1,0 +1,192 @@
+{
+  "domain_id": "ml_deployment_monitoring",
+  "domain_name": "ML 上線與維護",
+  "skills": [
+    {
+      "skill_id": "model_deployment",
+      "name": "模型部署",
+      "description": "能理解訓練與推論 pipeline 的差異。",
+      "learning_objectives": [
+        "能理解模型部署的核心概念",
+        "能在實務資料流程中使用模型部署",
+        "能辨識模型部署常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背模型部署定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用模型部署",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "schema_validation",
+      "name": "Schema 驗證",
+      "description": "能檢查欄位、型態、順序與缺失狀態。",
+      "learning_objectives": [
+        "能理解Schema 驗證的核心概念",
+        "能在實務資料流程中使用Schema 驗證",
+        "能辨識Schema 驗證常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背Schema 驗證定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用Schema 驗證",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "data_drift",
+      "name": "資料漂移",
+      "description": "能判斷線上資料分布變化與影響。",
+      "learning_objectives": [
+        "能理解資料漂移的核心概念",
+        "能在實務資料流程中使用資料漂移",
+        "能辨識資料漂移常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背資料漂移定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用資料漂移",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "model_monitoring",
+      "name": "模型監控",
+      "description": "能設計指標監控與警示。",
+      "learning_objectives": [
+        "能理解模型監控的核心概念",
+        "能在實務資料流程中使用模型監控",
+        "能辨識模型監控常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背模型監控定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用模型監控",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "retraining_strategy",
+      "name": "再訓練策略",
+      "description": "能判斷何時重訓與如何避免資料污染。",
+      "learning_objectives": [
+        "能理解再訓練策略的核心概念",
+        "能在實務資料流程中使用再訓練策略",
+        "能辨識再訓練策略常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背再訓練策略定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用再訓練策略",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "reproducibility",
+      "name": "可重現性",
+      "description": "能管理 random seed、版本、資料與環境。",
+      "learning_objectives": [
+        "能理解可重現性的核心概念",
+        "能在實務資料流程中使用可重現性",
+        "能辨識可重現性常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背可重現性定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用可重現性",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    }
+  ]
+}

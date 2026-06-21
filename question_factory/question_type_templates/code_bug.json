@@ -1,0 +1,8 @@
+{
+  "question_type": "code_bug",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "context", "code", "question", "choices", "answer", "explanation", "fixed_code", "tags"],
+  "goal": "測試使用者是否能辨識實務 ML 或資料處理程式中的邏輯錯誤。",
+  "must_include": ["一段可讀的 Python 程式碼", "一個表面可執行但邏輯錯誤的地方", "明確指出錯誤原因", "提供修正後程式碼"],
+  "must_avoid": ["語法錯誤當作主要錯誤", "其他選項明顯荒謬", "只問定義"],
+  "default_difficulty": 4
+}

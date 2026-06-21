@@ -1,0 +1,8 @@
+{
+  "question_type": "error_message",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "context", "error_message", "question", "choices", "answer", "explanation", "tags"],
+  "goal": "給出實務錯誤訊息，測試使用者能否判斷原因與修正方向。",
+  "must_include": ["真實風格錯誤訊息", "最可能原因", "處理方式"],
+  "must_avoid": ["錯誤訊息與答案無關", "只問英文翻譯", "解釋缺少修正方向"],
+  "default_difficulty": 4
+}

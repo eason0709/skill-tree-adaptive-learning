@@ -1,0 +1,8 @@
+{
+  "question_type": "evaluation_trap",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "context", "question", "choices", "answer", "explanation", "tags"],
+  "goal": "測試使用者是否能辨識模型評估不可信的原因。",
+  "must_include": ["模型評估結果", "可能造成誤判的流程或資料問題", "為何指標不可信"],
+  "must_avoid": ["只問 accuracy 定義", "沒有 validation 或 deployment 情境", "正解與解釋矛盾"],
+  "default_difficulty": 4
+}

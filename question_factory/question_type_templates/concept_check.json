@@ -1,0 +1,8 @@
+{
+  "question_type": "concept_check",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "question", "choices", "answer", "explanation", "tags"],
+  "goal": "測試使用者是否理解單一核心概念。",
+  "must_include": ["明確概念", "四個選項", "簡短但具體的解釋"],
+  "must_avoid": ["正解過長", "其他選項荒謬", "同義詞重複選項"],
+  "max_difficulty": 2
+}

@@ -1,0 +1,8 @@
+{
+  "question_type": "pipeline_choice",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "context", "question", "choices", "answer", "explanation", "tags"],
+  "goal": "給一個任務，要求使用者選出最合理的 ML pipeline 或流程順序。",
+  "must_include": ["任務背景", "流程順序差異", "避免資料洩漏或部署不一致的理由"],
+  "must_avoid": ["四個選項只有措辭差異", "選項全部都不合理", "沒有流程順序"],
+  "default_difficulty": 5
+}

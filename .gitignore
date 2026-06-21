@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv_shared/
+venv/
+env/
+
+# Local runtime data
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated question-factory runtime artifacts
+question_factory/generated_drafts/*.json
+question_factory/rejected_questions/*.json
+question_factory/validated_questions/*.json
+question_factory/reports/*.json
+
+# Keep release audit reports under reports/
+!reports/question_audit_report.md
+!reports/question_audit_summary.csv
+!reports/question_sample_review.csv
+!reports/question_validation_errors.csv
+!reports/question_duplicate_risks.csv
+
+_dev_pages/

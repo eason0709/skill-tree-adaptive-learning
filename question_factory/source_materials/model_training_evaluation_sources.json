@@ -1,0 +1,758 @@
+[
+  {
+    "source_id": "linear_regression_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "linear_regression"
+    ],
+    "topic": "線性回歸 常見情境 1",
+    "summary": "線性回歸 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "model_training_evaluation",
+      "linear_regression",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "linear_regression_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "linear_regression"
+    ],
+    "topic": "線性回歸 常見情境 2",
+    "summary": "線性回歸 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "model_training_evaluation",
+      "linear_regression",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "linear_regression_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "linear_regression"
+    ],
+    "topic": "線性回歸 常見情境 3",
+    "summary": "線性回歸 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "model_training_evaluation",
+      "linear_regression",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "logistic_regression_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "logistic_regression"
+    ],
+    "topic": "邏輯斯回歸 常見情境 1",
+    "summary": "邏輯斯回歸 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "model_training_evaluation",
+      "logistic_regression",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "logistic_regression_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "logistic_regression"
+    ],
+    "topic": "邏輯斯回歸 常見情境 2",
+    "summary": "邏輯斯回歸 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "model_training_evaluation",
+      "logistic_regression",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "logistic_regression_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "logistic_regression"
+    ],
+    "topic": "邏輯斯回歸 常見情境 3",
+    "summary": "邏輯斯回歸 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "model_training_evaluation",
+      "logistic_regression",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "decision_tree_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "decision_tree"
+    ],
+    "topic": "決策樹 常見情境 1",
+    "summary": "決策樹 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "model_training_evaluation",
+      "decision_tree",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "decision_tree_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "decision_tree"
+    ],
+    "topic": "決策樹 常見情境 2",
+    "summary": "決策樹 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "model_training_evaluation",
+      "decision_tree",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "decision_tree_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "decision_tree"
+    ],
+    "topic": "決策樹 常見情境 3",
+    "summary": "決策樹 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "model_training_evaluation",
+      "decision_tree",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "random_forest_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "random_forest"
+    ],
+    "topic": "Random Forest 常見情境 1",
+    "summary": "Random Forest 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "model_training_evaluation",
+      "random_forest",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "random_forest_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "random_forest"
+    ],
+    "topic": "Random Forest 常見情境 2",
+    "summary": "Random Forest 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "model_training_evaluation",
+      "random_forest",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "random_forest_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "random_forest"
+    ],
+    "topic": "Random Forest 常見情境 3",
+    "summary": "Random Forest 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "model_training_evaluation",
+      "random_forest",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "xgboost_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "xgboost"
+    ],
+    "topic": "Gradient Boosting / XGBoost 常見情境 1",
+    "summary": "Gradient Boosting / XGBoost 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "model_training_evaluation",
+      "xgboost",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "xgboost_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "xgboost"
+    ],
+    "topic": "Gradient Boosting / XGBoost 常見情境 2",
+    "summary": "Gradient Boosting / XGBoost 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "model_training_evaluation",
+      "xgboost",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "xgboost_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "xgboost"
+    ],
+    "topic": "Gradient Boosting / XGBoost 常見情境 3",
+    "summary": "Gradient Boosting / XGBoost 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "model_training_evaluation",
+      "xgboost",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "cross_validation_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "cross_validation"
+    ],
+    "topic": "交叉驗證 常見情境 1",
+    "summary": "交叉驗證 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "model_training_evaluation",
+      "cross_validation",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "cross_validation_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "cross_validation"
+    ],
+    "topic": "交叉驗證 常見情境 2",
+    "summary": "交叉驗證 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "model_training_evaluation",
+      "cross_validation",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "cross_validation_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "cross_validation"
+    ],
+    "topic": "交叉驗證 常見情境 3",
+    "summary": "交叉驗證 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "model_training_evaluation",
+      "cross_validation",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "metrics_classification_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "metrics_classification"
+    ],
+    "topic": "分類指標 常見情境 1",
+    "summary": "分類指標 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "model_training_evaluation",
+      "metrics_classification",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "metrics_classification_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "metrics_classification"
+    ],
+    "topic": "分類指標 常見情境 2",
+    "summary": "分類指標 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "model_training_evaluation",
+      "metrics_classification",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "metrics_classification_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "metrics_classification"
+    ],
+    "topic": "分類指標 常見情境 3",
+    "summary": "分類指標 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "model_training_evaluation",
+      "metrics_classification",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "metrics_regression_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "metrics_regression"
+    ],
+    "topic": "回歸指標 常見情境 1",
+    "summary": "回歸指標 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "model_training_evaluation",
+      "metrics_regression",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "metrics_regression_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "metrics_regression"
+    ],
+    "topic": "回歸指標 常見情境 2",
+    "summary": "回歸指標 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "model_training_evaluation",
+      "metrics_regression",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "metrics_regression_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "metrics_regression"
+    ],
+    "topic": "回歸指標 常見情境 3",
+    "summary": "回歸指標 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "model_training_evaluation",
+      "metrics_regression",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "overfitting_underfitting_source_1",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "overfitting_underfitting"
+    ],
+    "topic": "過擬合與欠擬合 常見情境 1",
+    "summary": "過擬合與欠擬合 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "model_training_evaluation",
+      "overfitting_underfitting",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "overfitting_underfitting_source_2",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "overfitting_underfitting"
+    ],
+    "topic": "過擬合與欠擬合 常見情境 2",
+    "summary": "過擬合與欠擬合 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "model_training_evaluation",
+      "overfitting_underfitting",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "overfitting_underfitting_source_3",
+    "domain_id": "model_training_evaluation",
+    "skills": [
+      "overfitting_underfitting"
+    ],
+    "topic": "過擬合與欠擬合 常見情境 3",
+    "summary": "過擬合與欠擬合 在 模型訓練與評估 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "model_training_evaluation",
+      "overfitting_underfitting",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  }
+]

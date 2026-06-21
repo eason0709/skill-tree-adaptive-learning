@@ -1,0 +1,32 @@
+[
+  {
+    "template_id": "coding_preprocess_001",
+    "skill_id": "data_preprocessing",
+    "title": "資料欄位型別不穩定的前處理函式",
+    "scenario": "你接手一個房價預測資料集。訓練資料中的 total_area 欄位大多是數字，但正式資料可能混有空字串、'unknown'、'1,200' 這類格式。",
+    "task": "寫一個 preprocess_area(df) 函式，將 total_area 轉成可用的數值欄位，並保留資料品質警告。",
+    "inputs": ["pandas DataFrame", "欄位 total_area 可能包含 int、float、str、空值、千分位逗號"],
+    "requirements": ["不可直接刪除所有異常列", "需要處理千分位逗號", "需要把無法轉換的值記錄成 warning_count", "需要回傳處理後的 DataFrame 與摘要 dict"],
+    "rubric": ["是否避免 silent failure", "是否能處理 mixed type", "是否有保留資料品質資訊", "是否避免 train/test pipeline 不一致"]
+  },
+  {
+    "template_id": "coding_validation_001",
+    "skill_id": "model_evaluation",
+    "title": "避免資料洩漏的 validation split",
+    "scenario": "你要預測使用者未來是否流失。資料中同一個 user_id 可能出現在多筆紀錄中。若直接 random split，validation 分數異常偏高。",
+    "task": "寫一個 split_by_group(df, group_col, test_size, seed) 函式，確保同一個 user_id 不會同時出現在 train 和 validation。",
+    "inputs": ["pandas DataFrame", "group_col 例如 user_id", "test_size 介於 0 和 1"],
+    "requirements": ["train/validation 的 group 不可重疊", "需要可重現 seed", "需要回傳 train_df、valid_df、split_summary", "需要檢查 validation 是否為空"],
+    "rubric": ["是否正確處理 group leakage", "是否有邊界條件檢查", "是否提供 split summary", "是否能說明為何 random split 不適合"]
+  },
+  {
+    "template_id": "coding_deploy_001",
+    "skill_id": "neural_network_basics",
+    "title": "訓練與推論前處理一致性檢查",
+    "scenario": "模型在 notebook validation 表現正常，但部署成 API 後預測結果明顯偏掉。懷疑訓練與推論前處理不一致。",
+    "task": "設計一個 check_inference_schema(train_schema, inference_payload) 函式，檢查欄位缺失、額外欄位、型別錯誤與順序不一致。",
+    "inputs": ["train_schema: dict，包含欄位名稱與預期型別", "inference_payload: dict 或 DataFrame row"],
+    "requirements": ["列出 missing columns", "列出 unexpected columns", "列出 type mismatch", "輸出 pass/fail 與錯誤摘要"],
+    "rubric": ["是否能防止 schema mismatch", "是否有清楚錯誤訊息", "是否適合放入 production API", "是否可測試"]
+  }
+]

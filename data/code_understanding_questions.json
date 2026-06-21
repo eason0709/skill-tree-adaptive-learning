@@ -1,0 +1,209 @@
+[
+  {
+    "question_id": "code_understand_scaler_001",
+    "skill_id": "data_preprocessing",
+    "question_type": "code_understanding",
+    "difficulty": 4,
+    "question": "閱讀程式碼：StandardScaler 用在 train 與 validation。這段程式最大的問題是什麼？",
+    "prompt": "這段程式最大的問題是什麼？",
+    "code": "from sklearn.preprocessing import StandardScaler\n\nscaler = StandardScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_valid_scaled = scaler.fit_transform(X_valid)",
+    "choices": [
+      "validation data 被重新 fit scaler，造成前處理流程不一致",
+      "StandardScaler 不能用在 validation data",
+      "X_train 不能使用 fit_transform",
+      "這段程式沒有問題"
+    ],
+    "answer": "validation data 被重新 fit scaler，造成前處理流程不一致",
+    "explanation": "scaler 應該只在 training data 上 fit。validation/test data 只能使用 transform，否則前處理參數來自不同資料分布，評估流程會不一致。",
+    "fixed_code": "scaler = StandardScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_valid_scaled = scaler.transform(X_valid)",
+    "tags": [
+      "preprocessing",
+      "validation",
+      "scikit-learn"
+    ]
+  },
+  {
+    "question_id": "code_understand_leakage_001",
+    "skill_id": "validation",
+    "question_type": "code_understanding",
+    "difficulty": 5,
+    "question": "閱讀程式碼：在切分資料前建立 target mean encoding。這段流程可能造成什麼問題？",
+    "prompt": "這段流程可能造成什麼問題？",
+    "code": "df['category_target_mean'] = df.groupby('category')['target'].transform('mean')\n\nX = df.drop(columns=['target'])\ny = df['target']\nX_train, X_valid, y_train, y_valid = train_test_split(X, y, random_state=42)",
+    "choices": [
+      "可能造成資料洩漏，validation 的 target 資訊已參與特徵建立",
+      "groupby 不能用在類別欄位",
+      "train_test_split 不能切 pandas DataFrame",
+      "target mean encoding 一定會讓模型變差"
+    ],
+    "answer": "可能造成資料洩漏，validation 的 target 資訊已參與特徵建立",
+    "explanation": "使用 target 建立特徵時，應該先切分資料，且 encoding 參數只能由 training fold 估計。否則 validation/test target 會以間接形式進入特徵。",
+    "fixed_code": "X_train, X_valid, y_train, y_valid = train_test_split(X_raw, y, random_state=42)\n# 只用 X_train, y_train 計算 encoding，再套用到 validation。",
+    "tags": [
+      "data leakage",
+      "encoding",
+      "validation"
+    ]
+  },
+  {
+    "question_id": "code_understand_unknown_category_001",
+    "skill_id": "data_preprocessing",
+    "question_type": "code_understanding",
+    "difficulty": 4,
+    "question": "閱讀程式碼：OneHotEncoder 在測試資料遇到未知類別。可能發生什麼問題？",
+    "prompt": "如果測試資料出現訓練資料沒有的 city，這段程式可能會怎樣？",
+    "code": "encoder = OneHotEncoder()\nX_train_city = encoder.fit_transform(train[['city']])\nX_test_city = encoder.transform(test[['city']])",
+    "choices": [
+      "若未設定 handle_unknown='ignore'，測試時遇到未知類別可能報錯",
+      "OneHotEncoder 不能處理 city 欄位",
+      "fit_transform 會自動刪除未知類別",
+      "測試資料一定不能做 transform"
+    ],
+    "answer": "若未設定 handle_unknown='ignore'，測試時遇到未知類別可能報錯",
+    "explanation": "實務資料常出現訓練階段未看過的類別。OneHotEncoder 可以設定 handle_unknown='ignore'，避免部署或測試時因新類別報錯。",
+    "fixed_code": "encoder = OneHotEncoder(handle_unknown='ignore')\nX_train_city = encoder.fit_transform(train[['city']])\nX_test_city = encoder.transform(test[['city']])",
+    "tags": [
+      "categorical feature",
+      "production",
+      "preprocessing"
+    ]
+  },
+  {
+    "question_id": "code_understand_train_eval_001",
+    "skill_id": "model_evaluation",
+    "question_type": "code_understanding",
+    "difficulty": 4,
+    "question": "閱讀程式碼：模型在同一份資料上訓練與評估。這個 accuracy 為什麼不可信？",
+    "prompt": "這個 accuracy 為什麼不能代表模型泛化能力？",
+    "code": "model.fit(X, y)\npred = model.predict(X)\nprint(accuracy_score(y, pred))",
+    "choices": [
+      "訓練與評估使用同一份資料，無法估計 unseen data 表現",
+      "accuracy_score 不能用於分類問題",
+      "predict 只能用在 validation data",
+      "model.fit 不能直接接收 X 和 y"
+    ],
+    "answer": "訓練與評估使用同一份資料，無法估計 unseen data 表現",
+    "explanation": "這只能反映 training performance。模型可能只是記住訓練資料，必須用 validation/test 或 cross-validation 評估泛化能力。",
+    "fixed_code": "X_train, X_valid, y_train, y_valid = train_test_split(X, y, random_state=42)\nmodel.fit(X_train, y_train)\npred = model.predict(X_valid)\nprint(accuracy_score(y_valid, pred))",
+    "tags": [
+      "evaluation",
+      "overfitting",
+      "validation"
+    ]
+  },
+  {
+    "question_id": "code_understand_missing_value_001",
+    "skill_id": "data_preprocessing",
+    "question_type": "code_understanding",
+    "difficulty": 4,
+    "question": "閱讀程式碼：用整份資料計算中位數後再切分資料。這在嚴格評估下有什麼問題？",
+    "prompt": "這段缺失值處理在嚴格評估流程下有什麼問題？",
+    "code": "df['age'] = df['age'].fillna(df['age'].median())\nX_train, X_valid, y_train, y_valid = train_test_split(X, y, random_state=42)",
+    "choices": [
+      "validation 資料分布參與了中位數估計，嚴格來說可能造成 preprocessing leakage",
+      "median 不能用來補缺失值",
+      "fillna 會改變 target 欄位",
+      "train_test_split 會移除缺失值"
+    ],
+    "answer": "validation 資料分布參與了中位數估計，嚴格來說可能造成 preprocessing leakage",
+    "explanation": "補值統計量應該只由 training data 估計，再套用到 validation/test。雖然不如 target leakage 嚴重，但仍會讓評估流程不乾淨。",
+    "fixed_code": "X_train, X_valid, y_train, y_valid = train_test_split(X, y, random_state=42)\nmedian_age = X_train['age'].median()\nX_train['age'] = X_train['age'].fillna(median_age)\nX_valid['age'] = X_valid['age'].fillna(median_age)",
+    "tags": [
+      "missing value",
+      "preprocessing",
+      "leakage"
+    ]
+  },
+  {
+    "question_id": "code_understand_chained_assignment_001",
+    "skill_id": "python_basics",
+    "question_type": "code_understanding",
+    "difficulty": 3,
+    "question": "閱讀程式碼：pandas 篩選後直接賦值。可能出現什麼問題？",
+    "prompt": "這段 pandas 程式可能出現什麼問題？",
+    "code": "df_adult = df[df['age'] >= 18]\ndf_adult['is_adult'] = 1",
+    "choices": [
+      "可能觸發 SettingWithCopyWarning，賦值不一定作用在原資料或預期物件上",
+      "DataFrame 不能用布林條件篩選",
+      "欄位名稱不能叫 is_adult",
+      "age 欄位不能跟整數比較"
+    ],
+    "answer": "可能觸發 SettingWithCopyWarning，賦值不一定作用在原資料或預期物件上",
+    "explanation": "pandas 篩選後可能得到 view 或 copy。較安全做法是使用 .copy()，或對原 df 使用 .loc 明確賦值。",
+    "fixed_code": "df_adult = df[df['age'] >= 18].copy()\ndf_adult['is_adult'] = 1",
+    "tags": [
+      "pandas",
+      "debugging",
+      "data cleaning"
+    ]
+  },
+  {
+    "question_id": "code_understand_pipeline_fit_002",
+    "skill_id": "data_preprocessing",
+    "question_type": "code_understanding",
+    "difficulty": 5,
+    "question": "閱讀程式碼：這段 pipeline 評估流程最大的問題是什麼？",
+    "prompt": "這段 pipeline 評估流程最大的問題是什麼？",
+    "code": "preprocess = ColumnTransformer([...])\nX_all = preprocess.fit_transform(X)\nX_train, X_valid, y_train, y_valid = train_test_split(X_all, y, test_size=0.2)\nmodel.fit(X_train, y_train)\npred = model.predict(X_valid)",
+    "choices": [
+      "前處理在切分前已經 fit 到整份 X，可能造成 validation 資訊洩漏",
+      "ColumnTransformer 不能和 train_test_split 一起使用",
+      "model.fit 一定要放在 train_test_split 前面",
+      "predict 不能用在 validation data"
+    ],
+    "answer": "前處理在切分前已經 fit 到整份 X，可能造成 validation 資訊洩漏",
+    "explanation": "前處理應包在 Pipeline 裡，並只在 training data fit。validation/test 只能經由已 fit 的 pipeline transform。",
+    "fixed_code": "X_train, X_valid, y_train, y_valid = train_test_split(X, y, test_size=0.2)\npipe = Pipeline([('preprocess', preprocess), ('model', model)])\npipe.fit(X_train, y_train)\npred = pipe.predict(X_valid)",
+    "tags": [
+      "pipeline",
+      "data_leakage",
+      "validation"
+    ]
+  },
+  {
+    "question_id": "code_understand_pandas_merge_001",
+    "skill_id": "data_preprocessing",
+    "question_type": "code_understanding",
+    "difficulty": 4,
+    "question": "閱讀程式碼：這段 merge 後最需要檢查什麼？",
+    "prompt": "這段 merge 後最需要檢查什麼？",
+    "code": "df = orders.merge(user_table, on='user_id', how='left')",
+    "choices": [
+      "merge 是否造成列數增加或重複，因為 user_table 可能不是一個 user_id 一列",
+      "left merge 一定會刪除 orders 的資料",
+      "merge 後所有欄位都會自動標準化",
+      "how='left' 不能用在 user_id"
+    ],
+    "answer": "merge 是否造成列數增加或重複，因為 user_table 可能不是一個 user_id 一列",
+    "explanation": "若右表 user_id 不唯一，left merge 會讓左表列數膨脹。實務上應檢查 key uniqueness 與 merge 前後 row count。",
+    "fixed_code": "assert user_table['user_id'].is_unique\ndf = orders.merge(user_table, on='user_id', how='left', validate='many_to_one')",
+    "tags": [
+      "pandas",
+      "merge",
+      "data_quality"
+    ]
+  },
+  {
+    "question_id": "code_understand_time_split_001",
+    "skill_id": "supervised_learning",
+    "question_type": "code_understanding",
+    "difficulty": 5,
+    "question": "閱讀程式碼：這段切分方式對時間序列資料可能有什麼問題？",
+    "prompt": "這段切分方式對時間序列資料可能有什麼問題？",
+    "code": "X_train, X_valid, y_train, y_valid = train_test_split(X, y, test_size=0.2, shuffle=True)",
+    "choices": [
+      "隨機切分可能讓未來資料進入訓練集，導致時間上的資料洩漏",
+      "test_size 不能設成 0.2",
+      "shuffle=True 會刪除 target",
+      "train_test_split 不能用在任何監督式學習"
+    ],
+    "answer": "隨機切分可能讓未來資料進入訓練集，導致時間上的資料洩漏",
+    "explanation": "時間序列任務通常需要依時間切分，確保訓練資料早於 validation/test，否則評估會過度樂觀。",
+    "fixed_code": "df = df.sort_values('timestamp')\n# 以前 80% 時間做 train，後 20% 時間做 validation",
+    "tags": [
+      "time_series",
+      "validation",
+      "data_leakage"
+    ]
+  }
+]

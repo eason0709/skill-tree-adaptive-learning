@@ -1,0 +1,425 @@
+[
+  {
+    "skill_id": "python_basics",
+    "name": "Python 基本語法",
+    "description": "能理解變數、型態、縮排與基本運算。",
+    "prerequisites": [],
+    "level": 1,
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構"
+  },
+  {
+    "skill_id": "python_list_dict",
+    "name": "list / dict / set",
+    "description": "能判斷 list、dict、set 的適用場景。",
+    "prerequisites": [
+      "python_basics"
+    ],
+    "level": 1,
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構"
+  },
+  {
+    "skill_id": "python_function",
+    "name": "函式與參數",
+    "description": "能理解函式、回傳值與參數設計。",
+    "prerequisites": [
+      "python_basics"
+    ],
+    "level": 1,
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構"
+  },
+  {
+    "skill_id": "python_loop_condition",
+    "name": "迴圈與條件判斷",
+    "description": "能看懂 for/if 與條件分支。",
+    "prerequisites": [
+      "python_basics"
+    ],
+    "level": 1,
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構"
+  },
+  {
+    "skill_id": "python_error_handling",
+    "name": "Python 錯誤處理",
+    "description": "能判斷 KeyError、TypeError、IndexError 等常見錯誤。",
+    "prerequisites": [
+      "python_list_dict",
+      "python_function"
+    ],
+    "level": 1,
+    "domain_id": "python_basics",
+    "domain_name": "Python 基礎與資料結構"
+  },
+  {
+    "skill_id": "pandas_selection",
+    "name": "資料選取與篩選",
+    "description": "能使用 loc、iloc、布林條件選取資料。",
+    "prerequisites": [
+      "python_list_dict"
+    ],
+    "level": 2,
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理"
+  },
+  {
+    "skill_id": "pandas_missing_values",
+    "name": "缺失值處理",
+    "description": "能判斷缺失值刪除、補值與保留的風險。",
+    "prerequisites": [
+      "pandas_selection"
+    ],
+    "level": 2,
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理"
+  },
+  {
+    "skill_id": "pandas_groupby",
+    "name": "groupby 與聚合",
+    "description": "能理解 groupby、agg 與統計彙整。",
+    "prerequisites": [
+      "pandas_selection"
+    ],
+    "level": 2,
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理"
+  },
+  {
+    "skill_id": "pandas_merge",
+    "name": "merge / join",
+    "description": "能判斷 key 唯一性、資料粒度與合併風險。",
+    "prerequisites": [
+      "pandas_groupby"
+    ],
+    "level": 2,
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理"
+  },
+  {
+    "skill_id": "pandas_datetime",
+    "name": "時間資料處理",
+    "description": "能處理 datetime、時間切分與時間特徵。",
+    "prerequisites": [
+      "pandas_selection"
+    ],
+    "level": 2,
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理"
+  },
+  {
+    "skill_id": "pandas_apply_vectorization",
+    "name": "apply 與向量化",
+    "description": "能判斷 apply、map、vectorized operation 的效率差異。",
+    "prerequisites": [
+      "pandas_selection"
+    ],
+    "level": 3,
+    "domain_id": "pandas_data_processing",
+    "domain_name": "Pandas 資料處理"
+  },
+  {
+    "skill_id": "descriptive_statistics",
+    "name": "描述統計",
+    "description": "能理解平均數、中位數、變異數與分布。",
+    "prerequisites": [
+      "python_basics"
+    ],
+    "level": 3,
+    "domain_id": "statistics_probability",
+    "domain_name": "統計與機率基礎"
+  },
+  {
+    "skill_id": "probability_basics",
+    "name": "機率基礎",
+    "description": "能理解機率、事件與獨立性。",
+    "prerequisites": [
+      "descriptive_statistics"
+    ],
+    "level": 3,
+    "domain_id": "statistics_probability",
+    "domain_name": "統計與機率基礎"
+  },
+  {
+    "skill_id": "conditional_probability",
+    "name": "條件機率",
+    "description": "能判斷條件機率與貝氏概念。",
+    "prerequisites": [
+      "probability_basics"
+    ],
+    "level": 3,
+    "domain_id": "statistics_probability",
+    "domain_name": "統計與機率基礎"
+  },
+  {
+    "skill_id": "sampling_bias",
+    "name": "抽樣偏差",
+    "description": "能辨識樣本偏差與資料代表性問題。",
+    "prerequisites": [
+      "descriptive_statistics"
+    ],
+    "level": 3,
+    "domain_id": "statistics_probability",
+    "domain_name": "統計與機率基礎"
+  },
+  {
+    "skill_id": "hypothesis_testing",
+    "name": "假設檢定",
+    "description": "能理解 p-value、顯著性與常見誤解。",
+    "prerequisites": [
+      "probability_basics"
+    ],
+    "level": 4,
+    "domain_id": "statistics_probability",
+    "domain_name": "統計與機率基礎"
+  },
+  {
+    "skill_id": "confidence_interval",
+    "name": "信賴區間",
+    "description": "能解讀信賴區間與不確定性。",
+    "prerequisites": [
+      "hypothesis_testing"
+    ],
+    "level": 4,
+    "domain_id": "statistics_probability",
+    "domain_name": "統計與機率基礎"
+  },
+  {
+    "skill_id": "data_preprocessing",
+    "name": "資料前處理總覽",
+    "description": "能安排資料清理、切分與前處理流程。",
+    "prerequisites": [
+      "pandas_missing_values",
+      "descriptive_statistics"
+    ],
+    "level": 4,
+    "domain_id": "preprocessing_feature_engineering",
+    "domain_name": "資料前處理與特徵工程"
+  },
+  {
+    "skill_id": "categorical_encoding",
+    "name": "類別編碼",
+    "description": "能處理 one-hot、unknown category 與高基數類別。",
+    "prerequisites": [
+      "data_preprocessing"
+    ],
+    "level": 4,
+    "domain_id": "preprocessing_feature_engineering",
+    "domain_name": "資料前處理與特徵工程"
+  },
+  {
+    "skill_id": "feature_scaling",
+    "name": "特徵縮放",
+    "description": "能判斷 StandardScaler、MinMaxScaler 的 fit/transform 範圍。",
+    "prerequisites": [
+      "data_preprocessing"
+    ],
+    "level": 4,
+    "domain_id": "preprocessing_feature_engineering",
+    "domain_name": "資料前處理與特徵工程"
+  },
+  {
+    "skill_id": "feature_engineering",
+    "name": "特徵工程",
+    "description": "能設計、檢查與避免特徵洩漏。",
+    "prerequisites": [
+      "categorical_encoding",
+      "feature_scaling"
+    ],
+    "level": 5,
+    "domain_id": "preprocessing_feature_engineering",
+    "domain_name": "資料前處理與特徵工程"
+  },
+  {
+    "skill_id": "train_valid_test_split",
+    "name": "資料切分",
+    "description": "能判斷 train/valid/test、time split 與 cross-validation。",
+    "prerequisites": [
+      "data_preprocessing"
+    ],
+    "level": 5,
+    "domain_id": "preprocessing_feature_engineering",
+    "domain_name": "資料前處理與特徵工程"
+  },
+  {
+    "skill_id": "data_leakage",
+    "name": "資料洩漏",
+    "description": "能辨識 target leakage、preprocessing leakage 與 temporal leakage。",
+    "prerequisites": [
+      "train_valid_test_split",
+      "feature_engineering"
+    ],
+    "level": 5,
+    "domain_id": "preprocessing_feature_engineering",
+    "domain_name": "資料前處理與特徵工程"
+  },
+  {
+    "skill_id": "linear_regression",
+    "name": "線性回歸",
+    "description": "能理解線性模型、係數與誤差。",
+    "prerequisites": [
+      "feature_scaling",
+      "descriptive_statistics"
+    ],
+    "level": 5,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "logistic_regression",
+    "name": "邏輯斯回歸",
+    "description": "能理解分類機率、decision threshold 與係數。",
+    "prerequisites": [
+      "linear_regression"
+    ],
+    "level": 5,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "decision_tree",
+    "name": "決策樹",
+    "description": "能理解切分規則、overfitting 與解釋性。",
+    "prerequisites": [
+      "train_valid_test_split"
+    ],
+    "level": 6,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "random_forest",
+    "name": "Random Forest",
+    "description": "能理解 bagging、特徵重要度與泛化。",
+    "prerequisites": [
+      "decision_tree"
+    ],
+    "level": 6,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "xgboost",
+    "name": "Gradient Boosting / XGBoost",
+    "description": "能理解 boosting、learning rate 與早停。",
+    "prerequisites": [
+      "decision_tree"
+    ],
+    "level": 6,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "cross_validation",
+    "name": "交叉驗證",
+    "description": "能使用 K-fold、stratified split 與 time-series split。",
+    "prerequisites": [
+      "train_valid_test_split"
+    ],
+    "level": 6,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "metrics_classification",
+    "name": "分類指標",
+    "description": "能判斷 accuracy、precision、recall、F1、AUC。",
+    "prerequisites": [
+      "logistic_regression"
+    ],
+    "level": 6,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "metrics_regression",
+    "name": "回歸指標",
+    "description": "能判斷 MAE、RMSE、R2 的適用場景。",
+    "prerequisites": [
+      "linear_regression"
+    ],
+    "level": 7,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "overfitting_underfitting",
+    "name": "過擬合與欠擬合",
+    "description": "能從 train/valid 表現判斷模型問題。",
+    "prerequisites": [
+      "cross_validation"
+    ],
+    "level": 7,
+    "domain_id": "model_training_evaluation",
+    "domain_name": "模型訓練與評估"
+  },
+  {
+    "skill_id": "model_deployment",
+    "name": "模型部署",
+    "description": "能理解訓練與推論 pipeline 的差異。",
+    "prerequisites": [
+      "metrics_classification"
+    ],
+    "level": 7,
+    "domain_id": "ml_deployment_monitoring",
+    "domain_name": "ML 上線與維護"
+  },
+  {
+    "skill_id": "schema_validation",
+    "name": "Schema 驗證",
+    "description": "能檢查欄位、型態、順序與缺失狀態。",
+    "prerequisites": [
+      "data_preprocessing"
+    ],
+    "level": 7,
+    "domain_id": "ml_deployment_monitoring",
+    "domain_name": "ML 上線與維護"
+  },
+  {
+    "skill_id": "data_drift",
+    "name": "資料漂移",
+    "description": "能判斷線上資料分布變化與影響。",
+    "prerequisites": [
+      "schema_validation",
+      "sampling_bias"
+    ],
+    "level": 7,
+    "domain_id": "ml_deployment_monitoring",
+    "domain_name": "ML 上線與維護"
+  },
+  {
+    "skill_id": "model_monitoring",
+    "name": "模型監控",
+    "description": "能設計指標監控與警示。",
+    "prerequisites": [
+      "model_deployment",
+      "data_drift"
+    ],
+    "level": 8,
+    "domain_id": "ml_deployment_monitoring",
+    "domain_name": "ML 上線與維護"
+  },
+  {
+    "skill_id": "retraining_strategy",
+    "name": "再訓練策略",
+    "description": "能判斷何時重訓與如何避免資料污染。",
+    "prerequisites": [
+      "model_monitoring"
+    ],
+    "level": 8,
+    "domain_id": "ml_deployment_monitoring",
+    "domain_name": "ML 上線與維護"
+  },
+  {
+    "skill_id": "reproducibility",
+    "name": "可重現性",
+    "description": "能管理 random seed、版本、資料與環境。",
+    "prerequisites": [
+      "model_deployment"
+    ],
+    "level": 8,
+    "domain_id": "ml_deployment_monitoring",
+    "domain_name": "ML 上線與維護"
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "source_id": "data_preprocessing_source_1",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "data_preprocessing"
+    ],
+    "topic": "資料前處理總覽 常見情境 1",
+    "summary": "資料前處理總覽 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "data_preprocessing",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_preprocessing_source_2",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "data_preprocessing"
+    ],
+    "topic": "資料前處理總覽 常見情境 2",
+    "summary": "資料前處理總覽 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "data_preprocessing",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_preprocessing_source_3",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "data_preprocessing"
+    ],
+    "topic": "資料前處理總覽 常見情境 3",
+    "summary": "資料前處理總覽 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "data_preprocessing",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "categorical_encoding_source_1",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "categorical_encoding"
+    ],
+    "topic": "類別編碼 常見情境 1",
+    "summary": "類別編碼 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "categorical_encoding",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "categorical_encoding_source_2",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "categorical_encoding"
+    ],
+    "topic": "類別編碼 常見情境 2",
+    "summary": "類別編碼 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "categorical_encoding",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "categorical_encoding_source_3",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "categorical_encoding"
+    ],
+    "topic": "類別編碼 常見情境 3",
+    "summary": "類別編碼 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "categorical_encoding",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "feature_scaling_source_1",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "feature_scaling"
+    ],
+    "topic": "特徵縮放 常見情境 1",
+    "summary": "特徵縮放 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "feature_scaling",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "feature_scaling_source_2",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "feature_scaling"
+    ],
+    "topic": "特徵縮放 常見情境 2",
+    "summary": "特徵縮放 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "feature_scaling",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "feature_scaling_source_3",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "feature_scaling"
+    ],
+    "topic": "特徵縮放 常見情境 3",
+    "summary": "特徵縮放 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "feature_scaling",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "feature_engineering_source_1",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "feature_engineering"
+    ],
+    "topic": "特徵工程 常見情境 1",
+    "summary": "特徵工程 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "feature_engineering",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "feature_engineering_source_2",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "feature_engineering"
+    ],
+    "topic": "特徵工程 常見情境 2",
+    "summary": "特徵工程 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "feature_engineering",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "feature_engineering_source_3",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "feature_engineering"
+    ],
+    "topic": "特徵工程 常見情境 3",
+    "summary": "特徵工程 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "feature_engineering",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "train_valid_test_split_source_1",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "train_valid_test_split"
+    ],
+    "topic": "資料切分 常見情境 1",
+    "summary": "資料切分 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "train_valid_test_split",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "train_valid_test_split_source_2",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "train_valid_test_split"
+    ],
+    "topic": "資料切分 常見情境 2",
+    "summary": "資料切分 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "train_valid_test_split",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "train_valid_test_split_source_3",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "train_valid_test_split"
+    ],
+    "topic": "資料切分 常見情境 3",
+    "summary": "資料切分 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "train_valid_test_split",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_leakage_source_1",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "data_leakage"
+    ],
+    "topic": "資料洩漏 常見情境 1",
+    "summary": "資料洩漏 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "data_leakage",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_leakage_source_2",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "data_leakage"
+    ],
+    "topic": "資料洩漏 常見情境 2",
+    "summary": "資料洩漏 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "data_leakage",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_leakage_source_3",
+    "domain_id": "preprocessing_feature_engineering",
+    "skills": [
+      "data_leakage"
+    ],
+    "topic": "資料洩漏 常見情境 3",
+    "summary": "資料洩漏 在 資料前處理與特徵工程 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "preprocessing_feature_engineering",
+      "data_leakage",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  }
+]

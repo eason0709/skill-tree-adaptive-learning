@@ -1,0 +1,178 @@
+﻿domain_name,skill_id,question_type,difficulty,question_id,question,answer,explanation
+ML 上線與維護,model_deployment,code_bug,4,v09_model_deployment_code_bug_3_ddbe75fa,"子領域：ML 上線與維護。技能：模型部署。
+
+以下程式碼可能可以執行，但你要做 code review：
+prediction = pipeline.predict(request_df)
+
+若這段與「模型部署」相關，最需要優先檢查哪種風險？",最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,code_function,3,v09_model_deployment_code_function_2_cbab7c58,"子領域：ML 上線與維護。技能：模型部署。
+
+以下程式碼出現在資料流程中：
+prediction = pipeline.predict(request_df)
+
+這段程式主要完成哪一類操作？",這段程式是在完成指定資料處理或模型流程的一個步驟,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,compare_methods,3,v09_model_deployment_compare_methods_8_6b7f3dfb,"子領域：ML 上線與維護。技能：模型部署。
+你正在比較兩種處理「模型部署」的方法。下列哪個比較基準較合理？",應根據資料型態、問題目標、可解釋性與評估指標選方法,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,concept_check,1,v09_model_deployment_concept_check_1_ddde5242,"子領域：ML 上線與維護。技能：模型部署。
+請判斷學習「模型部署」時，哪個觀念最能避免只背定義而無法應用？",先確認核心概念與使用條件，而不是只背函式名稱,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,data_case,4,v09_model_deployment_data_case_4_116dc076,"子領域：ML 上線與維護。技能：模型部署。
+你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「模型部署」時，下列哪個決策較合理？",應先分析資料分布、缺失、型態與切分方式，再決定處理策略,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,error_message,4,v09_model_deployment_error_message_7_f5edd89f,"子領域：ML 上線與維護。技能：模型部署。
+
+錯誤訊息：ValueError: input data for model_deployment has unexpected format
+
+這類錯誤最可能表示哪個問題？",這通常代表輸入資料、欄位、型態或前處理流程與預期不一致,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,evaluation_trap,5,v09_model_deployment_evaluation_trap_5_2fbb0214,"子領域：ML 上線與維護。技能：模型部署。
+模型在 validation 指標很好，但換到另一批資料後下降。若問題與「模型部署」相關，下列哪個評估判斷較合理？",這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,failure_analysis,5,v09_model_deployment_failure_analysis_9_36876c8e,"子領域：ML 上線與維護。技能：模型部署。
+Notebook 結果正常，但正式流程表現異常。若要排查「模型部署」相關問題，第一步應該看什麼？",應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+ML 上線與維護,model_deployment,pipeline_choice,5,v09_model_deployment_pipeline_choice_6_82475ca4,"子領域：ML 上線與維護。技能：模型部署。
+你要把「模型部署」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟,本題測的是「模型部署」在 ML 上線與維護 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,code_bug,4,v09_pandas_selection_code_bug_3_e88b2c88,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+
+以下程式碼可能可以執行，但你要做 code review：
+adult = df.loc[df['age'] >= 18, ['age', 'income']]
+
+若這段與「資料選取與篩選」相關，最需要優先檢查哪種風險？",最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,code_function,3,v09_pandas_selection_code_function_2_70e57113,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+
+以下程式碼出現在資料流程中：
+adult = df.loc[df['age'] >= 18, ['age', 'income']]
+
+這段程式主要完成哪一類操作？",這段程式是在完成指定資料處理或模型流程的一個步驟,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,compare_methods,3,v09_pandas_selection_compare_methods_8_4defc288,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+你正在比較兩種處理「資料選取與篩選」的方法。下列哪個比較基準較合理？",應根據資料型態、問題目標、可解釋性與評估指標選方法,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,concept_check,1,v09_pandas_selection_concept_check_1_06f00d38,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+請判斷學習「資料選取與篩選」時，哪個觀念最能避免只背定義而無法應用？",先確認核心概念與使用條件，而不是只背函式名稱,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,data_case,4,v09_pandas_selection_data_case_4_a7408ba0,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「資料選取與篩選」時，下列哪個決策較合理？",應先分析資料分布、缺失、型態與切分方式，再決定處理策略,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,error_message,4,v09_pandas_selection_error_message_7_b1a31b6a,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+
+錯誤訊息：ValueError: input data for pandas_selection has unexpected format
+
+這類錯誤最可能表示哪個問題？",這通常代表輸入資料、欄位、型態或前處理流程與預期不一致,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,evaluation_trap,5,v09_pandas_selection_evaluation_trap_5_3ccd94b4,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+模型在 validation 指標很好，但換到另一批資料後下降。若問題與「資料選取與篩選」相關，下列哪個評估判斷較合理？",這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,failure_analysis,5,v09_pandas_selection_failure_analysis_9_9de1b74d,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+Notebook 結果正常，但正式流程表現異常。若要排查「資料選取與篩選」相關問題，第一步應該看什麼？",應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Pandas 資料處理,pandas_selection,pipeline_choice,5,v09_pandas_selection_pipeline_choice_6_c8dc256c,"子領域：Pandas 資料處理。技能：資料選取與篩選。
+你要把「資料選取與篩選」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟,本題測的是「資料選取與篩選」在 Pandas 資料處理 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,code_bug,4,v09_python_basics_code_bug_3_7c6bd691,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+
+以下程式碼可能可以執行，但你要做 code review：
+x = '3'
+y = 2
+print(x * y)
+
+若這段與「Python 基本語法」相關，最需要優先檢查哪種風險？",最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,code_function,3,v09_python_basics_code_function_2_cd1a4ff3,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+
+以下程式碼出現在資料流程中：
+x = '3'
+y = 2
+print(x * y)
+
+這段程式主要完成哪一類操作？",這段程式是在完成指定資料處理或模型流程的一個步驟,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,compare_methods,3,v09_python_basics_compare_methods_8_d53133e8,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+你正在比較兩種處理「Python 基本語法」的方法。下列哪個比較基準較合理？",應根據資料型態、問題目標、可解釋性與評估指標選方法,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,concept_check,1,q_la_001,在資料表格中，一個 feature 通常代表什麼？,一筆資料的多個可量測屬性,feature 是用來描述樣本的可量測屬性，例如年齡、收入、感測器數值或類別欄位。
+Python 基礎與資料結構,python_basics,data_case,4,v09_python_basics_data_case_4_32e3b746,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「Python 基本語法」時，下列哪個決策較合理？",應先分析資料分布、缺失、型態與切分方式，再決定處理策略,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,error_message,4,v09_python_basics_error_message_7_5bc791ad,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+
+錯誤訊息：ValueError: input data for python_basics has unexpected format
+
+這類錯誤最可能表示哪個問題？",這通常代表輸入資料、欄位、型態或前處理流程與預期不一致,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,evaluation_trap,5,v09_python_basics_evaluation_trap_5_f6e6ec7e,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+模型在 validation 指標很好，但換到另一批資料後下降。若問題與「Python 基本語法」相關，下列哪個評估判斷較合理？",這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,failure_analysis,5,v09_python_basics_failure_analysis_9_6622a865,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+Notebook 結果正常，但正式流程表現異常。若要排查「Python 基本語法」相關問題，第一步應該看什麼？",應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+Python 基礎與資料結構,python_basics,pipeline_choice,5,v09_python_basics_pipeline_choice_6_6e2a6036,"子領域：Python 基礎與資料結構。技能：Python 基本語法。
+你要把「Python 基本語法」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟,本題測的是「Python 基本語法」在 Python 基礎與資料結構 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,code_bug,4,v09_linear_regression_code_bug_3_8d78a8df,"子領域：模型訓練與評估。技能：線性回歸。
+
+以下程式碼可能可以執行，但你要做 code review：
+model = LinearRegression().fit(X_train, y_train)
+
+若這段與「線性回歸」相關，最需要優先檢查哪種風險？",最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,code_function,3,v09_linear_regression_code_function_2_75a25cdc,"子領域：模型訓練與評估。技能：線性回歸。
+
+以下程式碼出現在資料流程中：
+model = LinearRegression().fit(X_train, y_train)
+
+這段程式主要完成哪一類操作？",這段程式是在完成指定資料處理或模型流程的一個步驟,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,compare_methods,3,v09_linear_regression_compare_methods_8_e5c268b9,"子領域：模型訓練與評估。技能：線性回歸。
+你正在比較兩種處理「線性回歸」的方法。下列哪個比較基準較合理？",應根據資料型態、問題目標、可解釋性與評估指標選方法,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,concept_check,1,v09_linear_regression_concept_check_1_343d1708,"子領域：模型訓練與評估。技能：線性回歸。
+請判斷學習「線性回歸」時，哪個觀念最能避免只背定義而無法應用？",先確認核心概念與使用條件，而不是只背函式名稱,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,data_case,4,v09_linear_regression_data_case_4_2897d766,"子領域：模型訓練與評估。技能：線性回歸。
+你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「線性回歸」時，下列哪個決策較合理？",應先分析資料分布、缺失、型態與切分方式，再決定處理策略,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,error_message,4,v09_linear_regression_error_message_7_a7ccffb6,"子領域：模型訓練與評估。技能：線性回歸。
+
+錯誤訊息：ValueError: input data for linear_regression has unexpected format
+
+這類錯誤最可能表示哪個問題？",這通常代表輸入資料、欄位、型態或前處理流程與預期不一致,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,evaluation_trap,5,v09_linear_regression_evaluation_trap_5_12bb6356,"子領域：模型訓練與評估。技能：線性回歸。
+模型在 validation 指標很好，但換到另一批資料後下降。若問題與「線性回歸」相關，下列哪個評估判斷較合理？",這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,failure_analysis,5,v09_linear_regression_failure_analysis_9_be9c1f00,"子領域：模型訓練與評估。技能：線性回歸。
+Notebook 結果正常，但正式流程表現異常。若要排查「線性回歸」相關問題，第一步應該看什麼？",應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+模型訓練與評估,linear_regression,pipeline_choice,5,v09_linear_regression_pipeline_choice_6_8b021862,"子領域：模型訓練與評估。技能：線性回歸。
+你要把「線性回歸」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟,本題測的是「線性回歸」在 模型訓練與評估 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,code_bug,4,v09_descriptive_statistics_code_bug_3_e6522881,"子領域：統計與機率基礎。技能：描述統計。
+
+以下程式碼可能可以執行，但你要做 code review：
+median_income = df['income'].median()
+
+若這段與「描述統計」相關，最需要優先檢查哪種風險？",最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,code_function,3,v09_descriptive_statistics_code_function_2_0f9a1c7e,"子領域：統計與機率基礎。技能：描述統計。
+
+以下程式碼出現在資料流程中：
+median_income = df['income'].median()
+
+這段程式主要完成哪一類操作？",這段程式是在完成指定資料處理或模型流程的一個步驟,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,compare_methods,3,v09_descriptive_statistics_compare_methods_8_10a11be0,"子領域：統計與機率基礎。技能：描述統計。
+你正在比較兩種處理「描述統計」的方法。下列哪個比較基準較合理？",應根據資料型態、問題目標、可解釋性與評估指標選方法,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,concept_check,1,v09_descriptive_statistics_concept_check_1_c19177d5,"子領域：統計與機率基礎。技能：描述統計。
+請判斷學習「描述統計」時，哪個觀念最能避免只背定義而無法應用？",先確認核心概念與使用條件，而不是只背函式名稱,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,data_case,4,v09_descriptive_statistics_data_case_4_79bd5402,"子領域：統計與機率基礎。技能：描述統計。
+你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「描述統計」時，下列哪個決策較合理？",應先分析資料分布、缺失、型態與切分方式，再決定處理策略,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,error_message,4,v09_descriptive_statistics_error_message_7_cf46bf2d,"子領域：統計與機率基礎。技能：描述統計。
+
+錯誤訊息：ValueError: input data for descriptive_statistics has unexpected format
+
+這類錯誤最可能表示哪個問題？",這通常代表輸入資料、欄位、型態或前處理流程與預期不一致,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,evaluation_trap,5,v09_descriptive_statistics_evaluation_trap_5_9a40977f,"子領域：統計與機率基礎。技能：描述統計。
+模型在 validation 指標很好，但換到另一批資料後下降。若問題與「描述統計」相關，下列哪個評估判斷較合理？",這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,failure_analysis,5,v09_descriptive_statistics_failure_analysis_9_273488ba,"子領域：統計與機率基礎。技能：描述統計。
+Notebook 結果正常，但正式流程表現異常。若要排查「描述統計」相關問題，第一步應該看什麼？",應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+統計與機率基礎,descriptive_statistics,pipeline_choice,5,v09_descriptive_statistics_pipeline_choice_6_b0668f3b,"子領域：統計與機率基礎。技能：描述統計。
+你要把「描述統計」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟,本題測的是「描述統計」在 統計與機率基礎 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,code_bug,4,v09_data_preprocessing_code_bug_3_81c9ac0f,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+
+以下程式碼可能可以執行，但你要做 code review：
+X_train, X_valid, y_train, y_valid = train_test_split(X, y, stratify=y)
+
+若這段與「資料前處理總覽」相關，最需要優先檢查哪種風險？",最大的問題是流程看似可執行，但會造成評估或資料處理邏輯錯誤,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,code_function,3,v09_data_preprocessing_code_function_2_e61e0023,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+
+以下程式碼出現在資料流程中：
+X_train, X_valid, y_train, y_valid = train_test_split(X, y, stratify=y)
+
+這段程式主要完成哪一類操作？",這段程式是在完成指定資料處理或模型流程的一個步驟,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,compare_methods,3,v09_data_preprocessing_compare_methods_8_a3f68cae,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+你正在比較兩種處理「資料前處理總覽」的方法。下列哪個比較基準較合理？",應根據資料型態、問題目標、可解釋性與評估指標選方法,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,concept_check,1,v09_data_preprocessing_concept_check_1_e5014866,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+請判斷學習「資料前處理總覽」時，哪個觀念最能避免只背定義而無法應用？",先確認核心概念與使用條件，而不是只背函式名稱,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,data_case,4,v09_data_preprocessing_data_case_4_c8c3a227,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+你收到一份新資料，發現欄位分布、缺失比例或型態與預期不同。處理「資料前處理總覽」時，下列哪個決策較合理？",應先分析資料分布、缺失、型態與切分方式，再決定處理策略,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,error_message,4,v09_data_preprocessing_error_message_7_3f1f187b,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+
+錯誤訊息：ValueError: input data for data_preprocessing has unexpected format
+
+這類錯誤最可能表示哪個問題？",這通常代表輸入資料、欄位、型態或前處理流程與預期不一致,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,evaluation_trap,5,v09_data_preprocessing_evaluation_trap_5_96f19734,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+模型在 validation 指標很好，但換到另一批資料後下降。若問題與「資料前處理總覽」相關，下列哪個評估判斷較合理？",這個評估結果可能不可信，因為資料或指標設計沒有對齊真實泛化情境,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,failure_analysis,5,v09_data_preprocessing_failure_analysis_9_b4d1ee29,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+Notebook 結果正常，但正式流程表現異常。若要排查「資料前處理總覽」相關問題，第一步應該看什麼？",應先檢查資料、切分、指標、pipeline 與上線分布，而不是直接更換模型,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。
+資料前處理與特徵工程,data_preprocessing,pipeline_choice,5,v09_data_preprocessing_pipeline_choice_6_e404a247,"子領域：資料前處理與特徵工程。技能：資料前處理總覽。
+你要把「資料前處理總覽」整合進可重現的 ML pipeline。下列哪個流程設計最合理？",較合理的流程是先切分資料，再只用 training data fit 可學參數的步驟,本題測的是「資料前處理總覽」在 資料前處理與特徵工程 中的實務判斷。正確做法通常不是只看程式能不能跑，而是檢查資料來源、切分、前處理 fit 範圍、評估指標與上線資料是否一致。

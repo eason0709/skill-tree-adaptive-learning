@@ -1,0 +1,161 @@
+{
+  "domain_id": "python_basics",
+  "domain_name": "Python 基礎與資料結構",
+  "skills": [
+    {
+      "skill_id": "python_basics",
+      "name": "Python 基本語法",
+      "description": "能理解變數、型態、縮排與基本運算。",
+      "learning_objectives": [
+        "能理解Python 基本語法的核心概念",
+        "能在實務資料流程中使用Python 基本語法",
+        "能辨識Python 基本語法常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背Python 基本語法定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用Python 基本語法",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "python_list_dict",
+      "name": "list / dict / set",
+      "description": "能判斷 list、dict、set 的適用場景。",
+      "learning_objectives": [
+        "能理解list / dict / set的核心概念",
+        "能在實務資料流程中使用list / dict / set",
+        "能辨識list / dict / set常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背list / dict / set定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用list / dict / set",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "python_function",
+      "name": "函式與參數",
+      "description": "能理解函式、回傳值與參數設計。",
+      "learning_objectives": [
+        "能理解函式與參數的核心概念",
+        "能在實務資料流程中使用函式與參數",
+        "能辨識函式與參數常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背函式與參數定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用函式與參數",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "python_loop_condition",
+      "name": "迴圈與條件判斷",
+      "description": "能看懂 for/if 與條件分支。",
+      "learning_objectives": [
+        "能理解迴圈與條件判斷的核心概念",
+        "能在實務資料流程中使用迴圈與條件判斷",
+        "能辨識迴圈與條件判斷常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背迴圈與條件判斷定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用迴圈與條件判斷",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "python_error_handling",
+      "name": "Python 錯誤處理",
+      "description": "能判斷 KeyError、TypeError、IndexError 等常見錯誤。",
+      "learning_objectives": [
+        "能理解Python 錯誤處理的核心概念",
+        "能在實務資料流程中使用Python 錯誤處理",
+        "能辨識Python 錯誤處理常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背Python 錯誤處理定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用Python 錯誤處理",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    }
+  ]
+}

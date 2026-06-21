@@ -1,0 +1,8 @@
+{
+  "question_type": "code_function",
+  "required_fields": ["question_id", "skill_id", "question_type", "difficulty", "context", "code", "question", "choices", "answer", "explanation", "tags"],
+  "goal": "測試使用者是否看得懂實務資料處理或 ML 程式片段的功能。",
+  "must_include": ["可讀的 Python 程式碼", "程式主要功能", "符合情境的干擾選項"],
+  "must_avoid": ["語法錯誤", "只問函式名稱", "正解明顯比其他選項長太多"],
+  "default_difficulty": 3
+}

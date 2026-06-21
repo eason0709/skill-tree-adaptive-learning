@@ -1,0 +1,506 @@
+[
+  {
+    "source_id": "model_deployment_source_1",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "model_deployment"
+    ],
+    "topic": "模型部署 常見情境 1",
+    "summary": "模型部署 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "ml_deployment_monitoring",
+      "model_deployment",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "model_deployment_source_2",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "model_deployment"
+    ],
+    "topic": "模型部署 常見情境 2",
+    "summary": "模型部署 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "ml_deployment_monitoring",
+      "model_deployment",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "model_deployment_source_3",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "model_deployment"
+    ],
+    "topic": "模型部署 常見情境 3",
+    "summary": "模型部署 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "ml_deployment_monitoring",
+      "model_deployment",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "schema_validation_source_1",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "schema_validation"
+    ],
+    "topic": "Schema 驗證 常見情境 1",
+    "summary": "Schema 驗證 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "ml_deployment_monitoring",
+      "schema_validation",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "schema_validation_source_2",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "schema_validation"
+    ],
+    "topic": "Schema 驗證 常見情境 2",
+    "summary": "Schema 驗證 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "ml_deployment_monitoring",
+      "schema_validation",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "schema_validation_source_3",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "schema_validation"
+    ],
+    "topic": "Schema 驗證 常見情境 3",
+    "summary": "Schema 驗證 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "ml_deployment_monitoring",
+      "schema_validation",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_drift_source_1",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "data_drift"
+    ],
+    "topic": "資料漂移 常見情境 1",
+    "summary": "資料漂移 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "ml_deployment_monitoring",
+      "data_drift",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_drift_source_2",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "data_drift"
+    ],
+    "topic": "資料漂移 常見情境 2",
+    "summary": "資料漂移 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "ml_deployment_monitoring",
+      "data_drift",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "data_drift_source_3",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "data_drift"
+    ],
+    "topic": "資料漂移 常見情境 3",
+    "summary": "資料漂移 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "ml_deployment_monitoring",
+      "data_drift",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "model_monitoring_source_1",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "model_monitoring"
+    ],
+    "topic": "模型監控 常見情境 1",
+    "summary": "模型監控 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "ml_deployment_monitoring",
+      "model_monitoring",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "model_monitoring_source_2",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "model_monitoring"
+    ],
+    "topic": "模型監控 常見情境 2",
+    "summary": "模型監控 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "ml_deployment_monitoring",
+      "model_monitoring",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "model_monitoring_source_3",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "model_monitoring"
+    ],
+    "topic": "模型監控 常見情境 3",
+    "summary": "模型監控 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "ml_deployment_monitoring",
+      "model_monitoring",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "retraining_strategy_source_1",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "retraining_strategy"
+    ],
+    "topic": "再訓練策略 常見情境 1",
+    "summary": "再訓練策略 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "ml_deployment_monitoring",
+      "retraining_strategy",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "retraining_strategy_source_2",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "retraining_strategy"
+    ],
+    "topic": "再訓練策略 常見情境 2",
+    "summary": "再訓練策略 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "ml_deployment_monitoring",
+      "retraining_strategy",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "retraining_strategy_source_3",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "retraining_strategy"
+    ],
+    "topic": "再訓練策略 常見情境 3",
+    "summary": "再訓練策略 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "ml_deployment_monitoring",
+      "retraining_strategy",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "reproducibility_source_1",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "reproducibility"
+    ],
+    "topic": "可重現性 常見情境 1",
+    "summary": "可重現性 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "ml_deployment_monitoring",
+      "reproducibility",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "reproducibility_source_2",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "reproducibility"
+    ],
+    "topic": "可重現性 常見情境 2",
+    "summary": "可重現性 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "ml_deployment_monitoring",
+      "reproducibility",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "reproducibility_source_3",
+    "domain_id": "ml_deployment_monitoring",
+    "skills": [
+      "reproducibility"
+    ],
+    "topic": "可重現性 常見情境 3",
+    "summary": "可重現性 在 ML 上線與維護 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "ml_deployment_monitoring",
+      "reproducibility",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  }
+]

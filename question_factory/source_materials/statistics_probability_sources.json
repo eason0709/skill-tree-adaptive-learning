@@ -1,0 +1,506 @@
+[
+  {
+    "source_id": "descriptive_statistics_source_1",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "descriptive_statistics"
+    ],
+    "topic": "描述統計 常見情境 1",
+    "summary": "描述統計 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "statistics_probability",
+      "descriptive_statistics",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "descriptive_statistics_source_2",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "descriptive_statistics"
+    ],
+    "topic": "描述統計 常見情境 2",
+    "summary": "描述統計 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "statistics_probability",
+      "descriptive_statistics",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "descriptive_statistics_source_3",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "descriptive_statistics"
+    ],
+    "topic": "描述統計 常見情境 3",
+    "summary": "描述統計 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "statistics_probability",
+      "descriptive_statistics",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "probability_basics_source_1",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "probability_basics"
+    ],
+    "topic": "機率基礎 常見情境 1",
+    "summary": "機率基礎 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "statistics_probability",
+      "probability_basics",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "probability_basics_source_2",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "probability_basics"
+    ],
+    "topic": "機率基礎 常見情境 2",
+    "summary": "機率基礎 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "statistics_probability",
+      "probability_basics",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "probability_basics_source_3",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "probability_basics"
+    ],
+    "topic": "機率基礎 常見情境 3",
+    "summary": "機率基礎 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "statistics_probability",
+      "probability_basics",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "conditional_probability_source_1",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "conditional_probability"
+    ],
+    "topic": "條件機率 常見情境 1",
+    "summary": "條件機率 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "statistics_probability",
+      "conditional_probability",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "conditional_probability_source_2",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "conditional_probability"
+    ],
+    "topic": "條件機率 常見情境 2",
+    "summary": "條件機率 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "statistics_probability",
+      "conditional_probability",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "conditional_probability_source_3",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "conditional_probability"
+    ],
+    "topic": "條件機率 常見情境 3",
+    "summary": "條件機率 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "statistics_probability",
+      "conditional_probability",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "sampling_bias_source_1",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "sampling_bias"
+    ],
+    "topic": "抽樣偏差 常見情境 1",
+    "summary": "抽樣偏差 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "statistics_probability",
+      "sampling_bias",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "sampling_bias_source_2",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "sampling_bias"
+    ],
+    "topic": "抽樣偏差 常見情境 2",
+    "summary": "抽樣偏差 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "statistics_probability",
+      "sampling_bias",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "sampling_bias_source_3",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "sampling_bias"
+    ],
+    "topic": "抽樣偏差 常見情境 3",
+    "summary": "抽樣偏差 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "statistics_probability",
+      "sampling_bias",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "hypothesis_testing_source_1",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "hypothesis_testing"
+    ],
+    "topic": "假設檢定 常見情境 1",
+    "summary": "假設檢定 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "statistics_probability",
+      "hypothesis_testing",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "hypothesis_testing_source_2",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "hypothesis_testing"
+    ],
+    "topic": "假設檢定 常見情境 2",
+    "summary": "假設檢定 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "statistics_probability",
+      "hypothesis_testing",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "hypothesis_testing_source_3",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "hypothesis_testing"
+    ],
+    "topic": "假設檢定 常見情境 3",
+    "summary": "假設檢定 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "statistics_probability",
+      "hypothesis_testing",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "confidence_interval_source_1",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "confidence_interval"
+    ],
+    "topic": "信賴區間 常見情境 1",
+    "summary": "信賴區間 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "statistics_probability",
+      "confidence_interval",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "confidence_interval_source_2",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "confidence_interval"
+    ],
+    "topic": "信賴區間 常見情境 2",
+    "summary": "信賴區間 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "statistics_probability",
+      "confidence_interval",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "confidence_interval_source_3",
+    "domain_id": "statistics_probability",
+    "skills": [
+      "confidence_interval"
+    ],
+    "topic": "信賴區間 常見情境 3",
+    "summary": "信賴區間 在 統計與機率基礎 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "statistics_probability",
+      "confidence_interval",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  }
+]

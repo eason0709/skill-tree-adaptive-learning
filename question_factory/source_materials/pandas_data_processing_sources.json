@@ -1,0 +1,506 @@
+[
+  {
+    "source_id": "pandas_selection_source_1",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_selection"
+    ],
+    "topic": "資料選取與篩選 常見情境 1",
+    "summary": "資料選取與篩選 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_selection_source_2",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_selection"
+    ],
+    "topic": "資料選取與篩選 常見情境 2",
+    "summary": "資料選取與篩選 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_selection_source_3",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_selection"
+    ],
+    "topic": "資料選取與篩選 常見情境 3",
+    "summary": "資料選取與篩選 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_selection",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_missing_values_source_1",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_missing_values"
+    ],
+    "topic": "缺失值處理 常見情境 1",
+    "summary": "缺失值處理 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_missing_values_source_2",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_missing_values"
+    ],
+    "topic": "缺失值處理 常見情境 2",
+    "summary": "缺失值處理 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_missing_values_source_3",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_missing_values"
+    ],
+    "topic": "缺失值處理 常見情境 3",
+    "summary": "缺失值處理 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_missing_values",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_groupby_source_1",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_groupby"
+    ],
+    "topic": "groupby 與聚合 常見情境 1",
+    "summary": "groupby 與聚合 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_groupby",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_groupby_source_2",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_groupby"
+    ],
+    "topic": "groupby 與聚合 常見情境 2",
+    "summary": "groupby 與聚合 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_groupby",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_groupby_source_3",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_groupby"
+    ],
+    "topic": "groupby 與聚合 常見情境 3",
+    "summary": "groupby 與聚合 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "preprocessing_before_split",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_groupby",
+      "preprocessing_before_split"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_merge_source_1",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_merge"
+    ],
+    "topic": "merge / join 常見情境 1",
+    "summary": "merge / join 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "fit_transform_on_validation",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_merge",
+      "fit_transform_on_validation"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_merge_source_2",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_merge"
+    ],
+    "topic": "merge / join 常見情境 2",
+    "summary": "merge / join 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_merge",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_merge_source_3",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_merge"
+    ],
+    "topic": "merge / join 常見情境 3",
+    "summary": "merge / join 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_merge",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_datetime_source_1",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_datetime"
+    ],
+    "topic": "時間資料處理 常見情境 1",
+    "summary": "時間資料處理 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_datetime",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_datetime_source_2",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_datetime"
+    ],
+    "topic": "時間資料處理 常見情境 2",
+    "summary": "時間資料處理 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "schema_mismatch",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_datetime",
+      "schema_mismatch"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_datetime_source_3",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_datetime"
+    ],
+    "topic": "時間資料處理 常見情境 3",
+    "summary": "時間資料處理 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "general",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_datetime",
+      "general"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_apply_vectorization_source_1",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_apply_vectorization"
+    ],
+    "topic": "apply 與向量化 常見情境 1",
+    "summary": "apply 與向量化 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "unknown_category",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_apply_vectorization",
+      "unknown_category"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_apply_vectorization_source_2",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_apply_vectorization"
+    ],
+    "topic": "apply 與向量化 常見情境 2",
+    "summary": "apply 與向量化 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "setting_with_copy",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_apply_vectorization",
+      "setting_with_copy"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  },
+  {
+    "source_id": "pandas_apply_vectorization_source_3",
+    "domain_id": "pandas_data_processing",
+    "skills": [
+      "pandas_apply_vectorization"
+    ],
+    "topic": "apply 與向量化 常見情境 3",
+    "summary": "apply 與向量化 在 Pandas 資料處理 中常見於資料清理、建模、評估或部署流程，需要檢查輸入、處理順序與評估可信度。",
+    "bug_pattern": "merge_row_multiplication",
+    "tags": [
+      "pandas_data_processing",
+      "pandas_apply_vectorization",
+      "merge_row_multiplication"
+    ],
+    "question_types": [
+      "concept_check",
+      "code_function",
+      "code_bug",
+      "data_case",
+      "evaluation_trap",
+      "pipeline_choice",
+      "error_message"
+    ],
+    "difficulty_range": [
+      3,
+      5
+    ]
+  }
+]

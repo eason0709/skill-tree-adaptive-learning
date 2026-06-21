@@ -1,0 +1,192 @@
+{
+  "domain_id": "pandas_data_processing",
+  "domain_name": "Pandas 資料處理",
+  "skills": [
+    {
+      "skill_id": "pandas_selection",
+      "name": "資料選取與篩選",
+      "description": "能使用 loc、iloc、布林條件選取資料。",
+      "learning_objectives": [
+        "能理解資料選取與篩選的核心概念",
+        "能在實務資料流程中使用資料選取與篩選",
+        "能辨識資料選取與篩選常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背資料選取與篩選定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用資料選取與篩選",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "pandas_missing_values",
+      "name": "缺失值處理",
+      "description": "能判斷缺失值刪除、補值與保留的風險。",
+      "learning_objectives": [
+        "能理解缺失值處理的核心概念",
+        "能在實務資料流程中使用缺失值處理",
+        "能辨識缺失值處理常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背缺失值處理定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用缺失值處理",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "pandas_groupby",
+      "name": "groupby 與聚合",
+      "description": "能理解 groupby、agg 與統計彙整。",
+      "learning_objectives": [
+        "能理解groupby 與聚合的核心概念",
+        "能在實務資料流程中使用groupby 與聚合",
+        "能辨識groupby 與聚合常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背groupby 與聚合定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用groupby 與聚合",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "pandas_merge",
+      "name": "merge / join",
+      "description": "能判斷 key 唯一性、資料粒度與合併風險。",
+      "learning_objectives": [
+        "能理解merge / join的核心概念",
+        "能在實務資料流程中使用merge / join",
+        "能辨識merge / join常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背merge / join定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用merge / join",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "pandas_datetime",
+      "name": "時間資料處理",
+      "description": "能處理 datetime、時間切分與時間特徵。",
+      "learning_objectives": [
+        "能理解時間資料處理的核心概念",
+        "能在實務資料流程中使用時間資料處理",
+        "能辨識時間資料處理常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背時間資料處理定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用時間資料處理",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "pandas_apply_vectorization",
+      "name": "apply 與向量化",
+      "description": "能判斷 apply、map、vectorized operation 的效率差異。",
+      "learning_objectives": [
+        "能理解apply 與向量化的核心概念",
+        "能在實務資料流程中使用apply 與向量化",
+        "能辨識apply 與向量化常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背apply 與向量化定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用apply 與向量化",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    }
+  ]
+}

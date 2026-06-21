@@ -1,0 +1,192 @@
+{
+  "domain_id": "statistics_probability",
+  "domain_name": "統計與機率基礎",
+  "skills": [
+    {
+      "skill_id": "descriptive_statistics",
+      "name": "描述統計",
+      "description": "能理解平均數、中位數、變異數與分布。",
+      "learning_objectives": [
+        "能理解描述統計的核心概念",
+        "能在實務資料流程中使用描述統計",
+        "能辨識描述統計常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背描述統計定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用描述統計",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "probability_basics",
+      "name": "機率基礎",
+      "description": "能理解機率、事件與獨立性。",
+      "learning_objectives": [
+        "能理解機率基礎的核心概念",
+        "能在實務資料流程中使用機率基礎",
+        "能辨識機率基礎常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背機率基礎定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用機率基礎",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "conditional_probability",
+      "name": "條件機率",
+      "description": "能判斷條件機率與貝氏概念。",
+      "learning_objectives": [
+        "能理解條件機率的核心概念",
+        "能在實務資料流程中使用條件機率",
+        "能辨識條件機率常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背條件機率定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用條件機率",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "sampling_bias",
+      "name": "抽樣偏差",
+      "description": "能辨識樣本偏差與資料代表性問題。",
+      "learning_objectives": [
+        "能理解抽樣偏差的核心概念",
+        "能在實務資料流程中使用抽樣偏差",
+        "能辨識抽樣偏差常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背抽樣偏差定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用抽樣偏差",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "hypothesis_testing",
+      "name": "假設檢定",
+      "description": "能理解 p-value、顯著性與常見誤解。",
+      "learning_objectives": [
+        "能理解假設檢定的核心概念",
+        "能在實務資料流程中使用假設檢定",
+        "能辨識假設檢定常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背假設檢定定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用假設檢定",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    },
+    {
+      "skill_id": "confidence_interval",
+      "name": "信賴區間",
+      "description": "能解讀信賴區間與不確定性。",
+      "learning_objectives": [
+        "能理解信賴區間的核心概念",
+        "能在實務資料流程中使用信賴區間",
+        "能辨識信賴區間常見錯誤"
+      ],
+      "common_mistakes": [
+        "只背信賴區間定義但不知道使用條件",
+        "在 train/valid/test 流程中錯誤使用信賴區間",
+        "忽略資料型態、分布或上線情境"
+      ],
+      "allowed_question_types": [
+        "concept_check",
+        "code_function",
+        "code_bug",
+        "data_case",
+        "evaluation_trap",
+        "pipeline_choice",
+        "error_message"
+      ],
+      "difficulty_distribution": {
+        "1": 0.05,
+        "2": 0.1,
+        "3": 0.25,
+        "4": 0.35,
+        "5": 0.25
+      }
+    }
+  ]
+}
